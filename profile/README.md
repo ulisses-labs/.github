@@ -1,91 +1,82 @@
 # Ulisses Labs
 
-**Small automation. Applied AI. Reliable delivery.**
+Small automation studio for operational scripts, CSV cleanup, spreadsheet workflows and simple API integrations.
 
-Ulisses Labs is a technical lab focused on building small, reliable and well-documented solutions for automation, data workflows, API integrations and applied AI.
+Ulisses Labs builds small, documented and fixed-scope technical deliveries for teams that need to reduce manual operational work without starting a large software project.
 
-The goal is to reduce manual work, improve operational processes and create practical software assets with clear scope, human review and responsible use of technology.
+## Main package
 
-## Website
+### Lead CSV Cleanup Automation
 
-[View the Ulisses Labs website repository](https://github.com/ulisses-labs/ulisses-labs-site)
+We turn messy lead CSV files into clean, deduplicated datasets with a simple processing report.
 
-## Featured Case
+[View the package repository](https://github.com/ulisses-labs/automation-starter-nodejs)
 
-- [Lead CSV Cleanup Automation](https://github.com/ulisses-labs/automation-starter-nodejs)  
-  A public portfolio example showing how a small Node.js automation can clean duplicated and invalid lead records from a CSV file and generate a Markdown report.
+Includes:
 
-## Focus Areas
+- CSV review;
+- column normalization;
+- data cleanup;
+- duplicate removal;
+- clean output file;
+- simple report;
+- usage notes.
 
-- backend automation;
-- Python scripts for AI and data workflows;
-- Node.js automation;
-- API integrations;
-- data processing and transformation;
-- spreadsheet and CSV automation;
-- document and report generation;
-- CRM and operational workflow automation;
-- applied AI prototypes;
-- local AI experiments;
-- technical documentation;
-- human review of AI-assisted code.
+## Public case
 
-## Services
+[operational-automation-demo](https://github.com/ulisses-labs/operational-automation-demo)
 
-Ulisses Labs focuses on small and controlled technical deliveries, such as:
+A public technical case showing a simple workflow:
 
-- automation scripts for repetitive operational tasks;
-- data cleanup and transformation workflows;
-- CSV and spreadsheet automation;
-- API integrations between business tools;
-- automated reports and documentation;
-- applied AI prototypes for summarization, classification and document analysis;
-- technical playbooks, checklists and handoff documents;
-- review of AI-assisted code with focus on safety, clarity and maintainability.
+Input CSV -> processing workflow -> clean output -> report.
 
-## Technical Stack
+## What we build
 
-- Python;
-- JavaScript;
-- Node.js;
-- REST APIs;
-- SQL and NoSQL databases;
-- Docker;
-- Linux;
-- Git and GitHub;
-- automation tools;
-- AI APIs;
-- local AI models;
-- Cloudflare Pages;
-- Astro.
+- CSV cleanup;
+- spreadsheet cleanup;
+- deduplication;
+- small operational scripts;
+- simple API integrations;
+- lightweight reports;
+- fixed-scope automation.
+
+## Good fit
+
+- CSV cleanup;
+- Excel cleanup;
+- Google Sheets automation;
+- deduplication;
+- small scripts;
+- simple API integrations;
+- operational reports;
+- fixed-scope automation.
+
+## Not a good fit
+
+- full SaaS products;
+- ERP systems;
+- full CRM systems;
+- open-ended systems;
+- banking, credit or financing projects;
+- sensitive health data;
+- legally sensitive data;
+- payment gateways;
+- 24/7 support;
+- long-term maintenance without clear scope.
 
 ## Principles
 
-- clear scope;
-- small deliverables;
-- simple architecture;
-- documented delivery;
+- small scope;
+- clear deliverables;
+- simple documentation;
+- documented execution;
 - human review;
-- responsible use of AI;
-- security and privacy awareness;
-- no unnecessary complexity;
-- no exposure of private projects;
-- no use of real company data in public repositories.
+- no sensitive data;
+- low-risk execution.
 
-## What We Avoid
+## Links
 
-Ulisses Labs does not focus on large custom systems, open-ended maintenance, rushed projects without planning or solutions that depend on unclear requirements.
-
-The lab also avoids any project that involves unauthorized data access, platform abuse, unethical scraping, confidential business information or any conflict with professional responsibilities.
-
-## Current Stage
-
-Ulisses Labs is currently building its public portfolio, delivery process and reusable technical assets.
-
-The initial focus is on practical automation, applied AI experiments and small software projects that demonstrate technical quality, business understanding and disciplined execution.
-
-## Useful Links
-
-- [GitHub Organization](https://github.com/ulisses-labs)
+- [Ulisses Labs on GitHub](https://github.com/ulisses-labs)
 - [Lead CSV Cleanup Automation](https://github.com/ulisses-labs/automation-starter-nodejs)
-- [Ulisses Labs Site Repository](https://github.com/ulisses-labs/ulisses-labs-site)
+- [Public case: operational-automation-demo](https://github.com/ulisses-labs/operational-automation-demo)
+- [Website repository](https://github.com/ulisses-labs/ulisses-labs-site)
