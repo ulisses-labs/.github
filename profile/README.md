@@ -1,10 +1,12 @@
 # Ulisses Labs
 
-Small automation studio for operational scripts, CSV cleanup, spreadsheet workflows and simple API integrations.
+Small automation studio for CSV cleanup, spreadsheet workflows, operational scripts and simple API integrations.
 
 Ulisses Labs builds small, documented and fixed-scope technical deliveries for teams that need to reduce manual operational work without starting a large software project.
 
-## Main package
+The main offer is a scoped CSV cleanup automation: messy lead files in, clean data and a simple review report out.
+
+## Main offer
 
 ### Lead CSV Cleanup Automation
 
@@ -26,21 +28,19 @@ Includes:
 
 [operational-automation-demo](https://github.com/ulisses-labs/operational-automation-demo)
 
-A public technical case showing a simple workflow:
+A public technical case showing how an operational CSV workflow is structured:
 
-Input CSV -> processing workflow -> clean output -> report.
+Input CSV -> validation -> cleanup -> deduplication -> business rules -> output files -> report.
 
-## What we build
+### How to evaluate the case
 
-- CSV cleanup;
-- spreadsheet cleanup;
-- deduplication;
-- small operational scripts;
-- simple API integrations;
-- lightweight reports;
-- fixed-scope automation.
+- Start with the [case README](https://github.com/ulisses-labs/operational-automation-demo).
+- Inspect the [sample input CSV](https://github.com/ulisses-labs/operational-automation-demo/blob/main/data/input/customer_requests.csv).
+- Review the documented workflow and commands.
+- Run the demo locally to generate outputs in `data/output`, `reports`, `notifications` and `logs`.
+- Compare the pattern with the [Lead CSV Cleanup Automation](https://github.com/ulisses-labs/automation-starter-nodejs) offer.
 
-## Good fit
+## Accepted project types
 
 - CSV cleanup;
 - Excel cleanup;
@@ -51,7 +51,7 @@ Input CSV -> processing workflow -> clean output -> report.
 - operational reports;
 - fixed-scope automation.
 
-## Not a good fit
+## Not accepted
 
 - full SaaS products;
 - ERP systems;
@@ -79,4 +79,3 @@ Input CSV -> processing workflow -> clean output -> report.
 - [Ulisses Labs on GitHub](https://github.com/ulisses-labs)
 - [Lead CSV Cleanup Automation](https://github.com/ulisses-labs/automation-starter-nodejs)
 - [Public case: operational-automation-demo](https://github.com/ulisses-labs/operational-automation-demo)
-- [Website repository](https://github.com/ulisses-labs/ulisses-labs-site)
